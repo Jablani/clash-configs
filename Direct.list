@@ -12,10 +12,11 @@ IP-CIDR,34.29.46.152/32
 IP-CIDR,35.188.182.255/32
 
 #google 台湾IP
-IP-CIDR,104.199.184.202/32 
+IP-CIDR,35.194.175.251/32 
 
 # 域名后缀匹配
 DOMAIN-SUFFIX,baidu.com
+DOMAIN-SUFFIX,gll-trucking.us
 
 
 
